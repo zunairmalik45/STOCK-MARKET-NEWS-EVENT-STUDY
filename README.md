@@ -38,7 +38,7 @@ Legal news showed the largest average absolute price reaction.
 
 ## Project Files
 - `01_load_news.ipynb` – Data collection and preprocessing.
-- `02_analysis.ipynb` – Classification and event study analysis.
+- `02_analysis.(1)ipynb` – Classification and event study analysis.
 - `labeled.csv` – Manually labelled headlines.
 - `labeled_with_predictions.csv` – Classification predictions.
 - `classifier_accuracy.csv` – Model performance.
