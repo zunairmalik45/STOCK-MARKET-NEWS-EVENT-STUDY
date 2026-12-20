@@ -43,7 +43,7 @@ Legal news showed the largest average absolute price reaction.
 - `labeled_with_predictions.csv` – Classification predictions.
 - `classifier_accuracy.csv` – Model performance.
 - `results_by_type.csv` – Event study results.
-- `fig_reaction_by_type.webp` – Main visualization.
+- `fig_reaction_by_type.png` – Main visualization.
 
 ## Technologies
 Python, Pandas, NumPy, Matplotlib, SciPy, Scikit-learn, Hugging Face Transformers, and Google Colab.
